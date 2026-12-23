@@ -20,19 +20,35 @@ A real-time fleet simulator packaged as a single Go binary, with simulated vehic
 
 ## Toolbox
 
-- **Product engineering:** Go, .NET/C#, TypeScript, Node.js, React, and Angular
-- **Data and messaging:** PostgreSQL, RabbitMQ, NATS, and MQTT
-- **Architecture and delivery:** modular systems, event-driven workflows, OpenAPI, gRPC, observability, Docker, and CI
+- **Languages and runtimes:** Go, Java, .NET/C#, Python, TypeScript, and Node.js
+- **Backend:** ASP.NET Core, NestJS, FastAPI, gRPC, OpenAPI, and the Go standard library
+- **Frontend:** React, Next.js, Angular, Vite, TanStack Query, Leaflet, and Three.js
+- **Data and storage:** PostgreSQL with PostGIS and pgvector, Valkey, Elasticsearch, Firestore, S3-compatible object storage, and Zarr/xarray for climate data
+- **Messaging and real time:** RabbitMQ, NATS JetStream, Amazon SQS, Google Cloud Tasks, MQTT, WebSockets, and SSE
+- **AI and agents:** Claude API, LangChain, LangGraph, tool-calling agent loops, human approval gates, and evaluation suites
+- **Identity and security:** Keycloak, OpenID Connect, and backend-for-frontend sessions
+- **Cloud and infrastructure:** Docker, Compose, Caddy, Terraform, AWS, Google Cloud (Cloud Run), Oracle Cloud, and GitHub Actions
+- **Observability and testing:** OpenTelemetry, Grafana, Prometheus, Loki, Tempo, Jaeger, Testcontainers, Playwright, Vitest, xUnit, pytest, and k6
+- **Architecture:** modular monoliths, domain-driven design, event-driven workflows, transactional outbox, idempotency, and resilience patterns
 
 <p align="left">
   <img src="https://www.vectorlogo.zone/logos/golang/golang-icon.svg" alt="Go" title="Go" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" alt="Java" title="Java" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/dotnet/dotnet-icon.svg" alt=".NET" title=".NET" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="Python" title="Python" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="TypeScript" title="TypeScript" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="Node.js" title="Node.js" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/nestjs/nestjs-icon.svg" alt="NestJS" title="NestJS" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="React" title="React" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/nextjs/nextjs-icon.svg" alt="Next.js" title="Next.js" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/angular/angular-icon.svg" alt="Angular" title="Angular" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="Docker" title="Docker" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" title="Terraform" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="Grafana" title="Grafana" width="40" height="40" />
 </p>
 
 ## Let's connect
