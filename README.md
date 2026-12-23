@@ -6,6 +6,10 @@ I work across domain modeling, APIs, data, messaging, and modern web interfaces.
 
 ## Project Highlights
 
+### [Veranico](https://github.com/leohteixeira/veranico) · [live demo](https://veranico.leohteixeira.com)
+
+An AI agent that structures parametric rainfall cover for Brazilian agriculture: a broker describes a farm's exposure in plain language and gets a backtested trigger, an indicative price, a term sheet, and a submission that only a person can approve, with a map that exposes basis risk across the surrounding grid cells. It is a Python/FastAPI modular monolith with a hand-written agent loop on the Anthropic Messages API, ERA5-Land reanalysis in Zarr cubes, Firestore, transactional outbox delivered through Cloud Tasks, an evaluation suite, React with Leaflet, OpenTelemetry, and Terraform on Cloud Run.
+
 ### [Advisor Radar](https://github.com/leohteixeira/advisor-radar)
 
 A reference platform for financial advisory workflows, turning client signals into triage, cases, timelines, and advisor experiences. Built with Go, React, PostgreSQL, RabbitMQ, gRPC, and OpenTelemetry, with transactional outbox, decision-model-driven triage with Jev, SLA-driven cases, graceful degradation, and server-driven UI.
@@ -13,10 +17,6 @@ A reference platform for financial advisory workflows, turning client signals in
 ### [Fleet Pulse](https://github.com/leohteixeira/fleet-pulse)
 
 A real-time fleet simulator packaged as a single Go binary, with simulated vehicles communicating as real MQTT clients. It combines an embedded MQTT broker, PostgreSQL-backed state, SSE updates, idempotent commands, an audit trail, and an embedded web interface.
-
-### [Open Source Project Intelligence](https://github.com/leohteixeira/opensource-project-intelligence)
-
-An evolving platform for turning repository activity into evidence about project health, momentum, sustainability, and abandonment risk. It explores deterministic metrics and governed AI workflows with Go, PostgreSQL/pgvector, NATS JetStream, transactional outbox, OpenAPI, React, and OpenTelemetry.
 
 ## Toolbox
 
