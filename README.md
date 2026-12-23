@@ -24,10 +24,10 @@ A real-time fleet simulator packaged as a single Go binary, with simulated vehic
 - **Backend:** ASP.NET Core, NestJS, FastAPI, gRPC, OpenAPI, and the Go standard library
 - **Frontend:** React, Next.js, Angular, Vite, TanStack Query, Leaflet, and Three.js
 - **Data and storage:** PostgreSQL with PostGIS and pgvector, Valkey, Elasticsearch, Firestore, S3-compatible object storage, and Zarr/xarray for climate data
-- **Messaging and real time:** RabbitMQ, NATS JetStream, Amazon SQS, Google Cloud Tasks, MQTT, WebSockets, and SSE
+- **Messaging and real time:** RabbitMQ, Apache Kafka, NATS JetStream, Amazon SQS, Google Cloud Tasks, MQTT, WebSockets, and SSE
 - **AI and agents:** Claude API, LangChain, LangGraph, tool-calling agent loops, human approval gates, and evaluation suites
 - **Identity and security:** Keycloak, OpenID Connect, and backend-for-frontend sessions
-- **Cloud and infrastructure:** Docker, Compose, Caddy, Terraform, AWS, Google Cloud (Cloud Run), Oracle Cloud, and GitHub Actions
+- **Cloud and infrastructure:** Docker, Compose, Caddy, Terraform, AWS, Azure, Google Cloud (Cloud Run), Oracle Cloud, and GitHub Actions
 - **Observability and testing:** OpenTelemetry, Grafana, Prometheus, Loki, Tempo, Jaeger, Testcontainers, Playwright, Vitest, xUnit, pytest, and k6
 - **Architecture:** modular monoliths, domain-driven design, event-driven workflows, transactional outbox, idempotency, and resilience patterns
 
@@ -44,9 +44,11 @@ A real-time fleet simulator packaged as a single Go binary, with simulated vehic
   <img src="https://www.vectorlogo.zone/logos/angular/angular-icon.svg" alt="Angular" title="Angular" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="RabbitMQ" title="RabbitMQ" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Apache Kafka" title="Apache Kafka" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="Docker" title="Docker" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" title="Terraform" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS" width="40" height="40" />
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" title="Azure" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" title="Google Cloud" width="40" height="40" />
   <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="Grafana" title="Grafana" width="40" height="40" />
 </p>
